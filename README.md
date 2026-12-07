@@ -20,8 +20,8 @@
 
 <div align="center">
   <h3>Proyectos destacados</h3>
-  <a href="https://mte-portafolio.vercel.app/p/stockflow"><img src="assets/tarjetas/pin-stockflow-showcase.svg" alt="StockFlow" /></a>
-  <a href="https://mte-portafolio.vercel.app/p/m-docflow"><img src="assets/tarjetas/pin-m-docflow-showcase.svg" alt="m-docflow" /></a>
+  <a href="https://mte-portafolio.vercel.app/es/projects/stockflow/showcase"><img src="assets/tarjetas/pin-stockflow-showcase.svg" alt="StockFlow" /></a>
+  <a href="https://mte-portafolio.vercel.app/es/projects/m-docflow/showcase"><img src="assets/tarjetas/pin-m-docflow-showcase.svg" alt="m-docflow" /></a>
   <a href="https://mrln-trrs.github.io/Wallpaper-Whirr-music/"><img src="assets/tarjetas/pin-Wallpaper-Whirr-music.svg" alt="Wallpaper-Whirr-music" /></a>
   <a href="https://github.com/mrln-trrs/audio-visualizer"><img src="assets/tarjetas/pin-audio-visualizer.svg" alt="audio-visualizer" /></a>
   <a href="https://github.com/mrln-trrs/interprete-lsp"><img src="assets/tarjetas/pin-interprete-lsp.svg" alt="interprete-lsp" /></a>
@@ -35,9 +35,9 @@
     Los proyectos con código privado se muestran en vitrinas públicas («-showcase») con capturas, arquitectura y decisiones.<br/>
     En línea:
     <a href="https://mrln-trrs.github.io/Wallpaper-Whirr-music/">reproductor Whirr</a> ·
-    <a href="https://mte-portafolio.vercel.app/p/stockflow">StockFlow</a> ·
-    <a href="https://mte-portafolio.vercel.app/p/m-docflow">m-docflow</a> ·
-    <a href="https://mte-portafolio.vercel.app/p/gestion-proyectos-cnd">portafolio LRPD</a> ·
+    <a href="https://mte-portafolio.vercel.app/es/projects/stockflow/showcase">StockFlow</a> ·
+    <a href="https://mte-portafolio.vercel.app/es/projects/m-docflow/showcase">m-docflow</a> ·
+    <a href="https://mte-portafolio.vercel.app/es/projects/gestion-proyectos-cnd/showcase">portafolio LRPD</a> ·
     <a href="https://mte-portafolio.vercel.app">portafolio y blog</a>
   </sub>
 </div>
